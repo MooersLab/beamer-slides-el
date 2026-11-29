@@ -2,13 +2,37 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 # Library of elisp functions for creating Beamer slides inside Emacs
 
-This is a library of custom functions designed to accelerate the slide-by-slide assembly of a beamer presentation for scientific talks.
-Beamer is a LaTeX package that supports the assembly of slideshows and the making of posters.
+This library provides custom functions to speed up slide-by-slide assembly of Beamer presentations for scientific talks.
+Unlike in some fields, scientific talks are image-heavy and text-light.
+Think of each slide as a billboard that communicates one idea.
+The title of the slide is provided to be more precise about the take-home message of the content of the slide
 
-You are prompted to add the title of the slide, which is also used for the section title.
-The mouse cursor lands in the notes section to encourage recording some metadata about the slide.
-Some functions wrap the slide around an org-mode list (which will be converted to LaTeX) or the name of a figure to automate the assembly of list and image slides.
-These functions replace the reuse of existing slides as templates to avoid introducing bugs.
+Beamer is a LaTeX package that supports assembling slideshows and creating posters.
+You are prompted to add the slide title, which also serves as the section title.
+The mouse cursor lands in the notes section, prompting you to record metadata about the slide.
+Some functions wrap the slide around an Org-mode list (which will be converted to LaTeX) or a figure name to automate the assembly of list and image slides.
+These functions replace reusing existing slides as templates to avoid introducing bugs.
+
+
+# Why still make slides by hand in the Age of AI?
+
+I realize that many people use AI to assemble their slides.
+If your audience can tell your slides were made by AI because you're not yet a master of deception with AI, they will know you didn't put much effort into your slideshow and probably did not think deeply about it.
+They will feel cheated and upset that maybe somebody else who was more deserving should have filled your slot in the speaker lineup.
+
+# How to use AI responsibly in slide assembly
+
+AI might help you get over a mental block when assembling your slides, but you'll end up spending more time reworking AI-suggested slides than building them from scratch.
+
+Instead, these are more productive ways of using AI to prepare a slide show:
+
+- Use AI as a muse for suggestions on what content to include.
+- Use AI to make plots and tables.
+- Use AI to suggest the take-home message of the slide to go in the title.
+- Use AI to provide an audience member's perspective on your slides in order to identify gaps in clarity, content, logic, and flow.
+- Ask AI how you can replace text-heavy slides with images. The goal in scientific talks is to eliminate as many text-heavy slides as possible. It is better to show the items in a list with images than words. A text-light slideshow discourages the temptation to read from your slides.
+- Dictate the content of each note section of each slide. AI will transcribe your dictations. I usually memorize my talks and never refer to the notes, but generating these notes is part of figuring out what I want to say.
+
 
 ## Features:
 

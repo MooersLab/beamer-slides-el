@@ -1,6 +1,6 @@
-![Version](https://img.shields.io/static/v1?label=beamer-slides-el&message=0.1&color=brightcolor)
+![Version](https://img.shields.io/static/v1?label=beamer-slides-el&message=0.1.1&color=brightcolor)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-# Library of elisp functions for creating Beamer slides inside Emacs
+# Library of Elisp functions for creating Beamer slides inside Emacs
 
 This library provides custom functions to speed up slide-by-slide assembly of Beamer presentations for scientific talks.
 Unlike in some fields, scientific talks are image-heavy and text-light.
@@ -9,9 +9,9 @@ The title of the slide is provided to be more precise about the take-home messag
 
 Beamer is a LaTeX package that supports assembling slideshows and creating posters.
 You are prompted to add the slide title, which also serves as the section title.
-The mouse cursor lands in the notes section, prompting you to record metadata about the slide.
-Some functions wrap the slide around an Org-mode list (which will be converted to LaTeX) or a figure name to automate the assembly of list and image slides.
-These functions replace reusing existing slides as templates to avoid introducing bugs.
+The mouse cursor lands in the notes section, prompting you to record slide metadata.
+Some functions wrap the slide around an Org-mode list (which will be converted to LaTeX) or a figure name to automate assembling list and image slides.
+These functions replace reusing existing slides as templates.
 
 
 # Why still make slides by hand in the Age of AI?
@@ -37,12 +37,12 @@ Instead, these are more productive ways of using AI to prepare a slide show:
 ## Features:
 
 - Converting org-mode elements like dash lists and tables to Beamer format
-- Creating specialized slides (title, acknowledgements, equations, code blocks, etc.)
+- Creating specialized slides (title, acknowledgments, equations, code blocks, etc.)
 - Working with multimedia elements like images and videos
 - Supporting two-column layouts
 
 ## Installation with use-package and straight
-Add this to your `init.el` file and reload Emacs or evaluate in the scratch buffer.
+Add this to your `init.el` file and reload Emacs or evaluate it in the scratch buffer.
 Straight will `git clone` this repo and store it in the `repos` subfolder of your `.emacs.d` folder.
 ```elisp
 (use-package beamer-slides
@@ -55,15 +55,15 @@ The functions will always be available.
 
 ## Usage
 If you have the package **vertico** installed, enter `M-x beamer-slides-` to see a list of functions in the minibuffer.
-If you have installed the package **marginalia**, you will also see the document string's first line describing what the function does.
-Use `C-n` repeatedly to navigate downward to the function that you want to select and execute.
+If you have installed the **marginalia** package, you will also see the first line of the document string describing what the function does.
+Press `C-n` repeatedly to navigate down to the function you want to select and execute.
 
 ## Alternate approach of loading the package
 Add this function to your `init.el` file to load the file of home-made functions manually.
 Edit the file path to customize for your system:
 ```elisp
 ;;;## beamer-slides-load
-;; Inspried https://sachachua.com/dotemacs/index.html#org4dd39d0
+;; Inspired by https://sachachua.com/dotemacs/index.html#org4dd39d0
 (defun beamer-slides-load ()
   "Load beamer-slides.el file."
   (interactive)
@@ -81,7 +81,7 @@ Enter `M-x beamer-slides-load` to load the functions.
 | `beamer-slides-dash-to-bullet-list-slide` | Convert an org-mode dash list to a complete beamer slide with section |
 | `beamer-slides-wrap-image-prefix` | Wrap the image filename prefix in the current region with a beamer figure slide |
 | `beamer-slides-org-table-to-beamer-slide` | Convert an org-mode table to a LaTeX table in a beamer slide |
-| `beamer-slides-acknowledgements-slide` | Insert a beamer slide for acknowledgements with the standard format |
+| `beamer-slides-acknowledgements-slide` | Insert a beamer slide for acknowledgments with the standard format |
 | `beamer-slides-title-slide` | Insert a beamer title slide with the standard format |
 | `beamer-slides-code-block-slide` | Insert a beamer slide with a code block using the standard format |
 | `beamer-slides-beamer-aligned-equations-slide` | Insert a beamer slide with aligned equations using the standard format |
@@ -95,6 +95,8 @@ Passed 14 unit tests.
 |Version      | Changes                                                                                                                                  | Date                |
 |:------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------------|
 | Version 0.1 |   Added badges, funding, and update table. Initial commit.                                                                              | 2025 August 20   |
+| Version 0.1.1 |   Updated the text with a warning about using AI to make slides.                                                                      | 2026 November 29   |
+
 ## Sources of funding
 - NIH: R01 CA242845
 - NIH: R01 AI088011
